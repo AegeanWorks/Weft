@@ -30,5 +30,11 @@
     "index.html"
   ],
   "ui_checked_at": "2026-10-30",
-  "ui_source": "detected"
+  "ui_source": "detected",
+  "archived": true,
+  "archived_at": "2026-11-08",
+  "archive_reason": "Retired after the mobile-market review: a polished portfolio puzzle with a strong daily mode, but not a practical download-driven mobile product without a landscape and large-board redesign, retention content, and a marketing plan",
+  "archive_repo": "AegeanWorks/Weft",
+  "archive_description": "[ARCHIVED] A zero-dependency thread-routing puzzle: connect matching spools, cover every cell across 24 chambers and a daily weave. Read-only portfolio reference.",
+  "archive_origin": "projects/Weft"
 }
