@@ -1,4 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 640" role="img" aria-label="Weft social preview">
+  <title id="title">Weft social preview</title>
   <defs>
     <radialGradient id="bg" cx="18%" cy="0%" r="100%">
       <stop offset="0" stop-color="#183640"/>
